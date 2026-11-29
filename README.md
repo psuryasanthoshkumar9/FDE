@@ -274,3 +274,5 @@ This repository is my technical learning portfolio, documenting my journey towar
 ⭐ If you find this repository useful, feel free to explore and learn along with me!
 Building end-to-end engineering skills across Python, Generative AI, Agentic AI, DevOps, and Multi-Cloud technologies to develop and deploy intelligent real-world applications.
 ***
+
+Empowering end-to-end development with Python, Generative AI, Agentic AI, DevOps, and Cloud technologies to build intelligent, scalable, and production-ready applications.
